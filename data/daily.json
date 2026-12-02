@@ -1,13 +1,45 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "videos": [
     {
-      "id": "AtXM8N7484Y",
-      "title": "Ice Cream Medley",
-      "channelTitle": "Frankie Moreno - Topic",
-      "views": 1,
+      "id": "1l6QglwgF7o",
+      "title": "Mantra (Robbie Rivera Extended Remix)",
+      "channelTitle": "Michael Feiner - Topic",
+      "views": 28,
       "score": 2,
-      "publishedAt": "2026-09-02"
+      "publishedAt": "2026-09-22"
+    },
+    {
+      "id": "DVwnX7L0Qtw",
+      "title": "All Yours (feat. PowerDress) (Full Intention Dub Mix)",
+      "channelTitle": "Roisto - Topic",
+      "views": 19,
+      "score": 2,
+      "publishedAt": "2026-09-22"
+    },
+    {
+      "id": "OhgRtMqieng",
+      "title": "Your Body (Extended Mix)",
+      "channelTitle": "Lenno - Topic",
+      "views": 6,
+      "score": 2,
+      "publishedAt": "2026-09-22"
+    },
+    {
+      "id": "C9swolQVJwk",
+      "title": "Submariner",
+      "channelTitle": "Axwell - Topic",
+      "views": 30,
+      "score": 2,
+      "publishedAt": "2026-09-22"
+    },
+    {
+      "id": "dtvkAkhxSA8",
+      "title": "Losing My Mind (Extended Club Mix)",
+      "channelTitle": "Matt Caseli - Topic",
+      "views": 14,
+      "score": 2,
+      "publishedAt": "2026-09-22"
     }
   ]
 }
