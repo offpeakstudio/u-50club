@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "videos": [
     {
-      "id": "1l6QglwgF7o",
-      "title": "Mantra (Robbie Rivera Extended Remix)",
-      "channelTitle": "Michael Feiner - Topic",
-      "views": 28,
-      "score": 2,
-      "publishedAt": "2026-09-22"
-    },
-    {
-      "id": "DVwnX7L0Qtw",
-      "title": "All Yours (feat. PowerDress) (Full Intention Dub Mix)",
-      "channelTitle": "Roisto - Topic",
-      "views": 19,
-      "score": 2,
-      "publishedAt": "2026-09-22"
-    },
-    {
-      "id": "OhgRtMqieng",
-      "title": "Your Body (Extended Mix)",
-      "channelTitle": "Lenno - Topic",
+      "id": "VzoJ1ZJw_8g",
+      "title": "Forever Bae",
+      "channelTitle": "Profecy - Topic",
       "views": 6,
       "score": 2,
-      "publishedAt": "2026-09-22"
+      "publishedAt": "2026-04-23"
     },
     {
-      "id": "C9swolQVJwk",
-      "title": "Submariner",
-      "channelTitle": "Axwell - Topic",
-      "views": 30,
+      "id": "4NcDEazlu5g",
+      "title": "For the real ones",
+      "channelTitle": "Chris Pierce - Topic",
+      "views": 31,
       "score": 2,
-      "publishedAt": "2026-09-22"
+      "publishedAt": "2026-04-16"
     },
     {
-      "id": "dtvkAkhxSA8",
-      "title": "Losing My Mind (Extended Club Mix)",
-      "channelTitle": "Matt Caseli - Topic",
-      "views": 14,
+      "id": "zVJ_UaE2ZUE",
+      "title": "Waya Waya",
+      "channelTitle": "rXr - Topic",
+      "views": 17,
       "score": 2,
-      "publishedAt": "2026-09-22"
+      "publishedAt": "2026-04-06"
+    },
+    {
+      "id": "Yl4On9XgkG8",
+      "title": "Rise above the mist",
+      "channelTitle": "Titania Blossom - Topic",
+      "views": 11,
+      "score": 2,
+      "publishedAt": "2026-04-24"
+    },
+    {
+      "id": "3rnMzZHzv2E",
+      "title": "INNER MONSTER",
+      "channelTitle": "MIA LEXINE - Topic",
+      "views": 21,
+      "score": 2,
+      "publishedAt": "2026-04-04"
     }
   ]
 }
