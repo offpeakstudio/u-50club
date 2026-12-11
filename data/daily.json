@@ -1,45 +1,37 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "videos": [
     {
-      "id": "xFMqe7mD9dQ",
-      "title": "もなかの間違い探し(ゴールデンレトリバー)",
-      "channelTitle": "ドット.こむもな*🐶🎀ちゃんねる",
-      "views": 17,
-      "score": 102,
-      "publishedAt": "2026-06-03"
-    },
-    {
-      "id": "dYw6kTf3Sis",
-      "title": "小麦の通院記録Vol.3(ポメラニアン)",
-      "channelTitle": "ドット.こむもな*🐶🎀ちゃんねる",
-      "views": 11,
-      "score": 102,
-      "publishedAt": "2026-06-06"
-    },
-    {
-      "id": "VuNrZwp8tVA",
-      "title": "2200円のジャンクギターで「トリニティソウルグルーヴのテーマ」(デモ)",
-      "channelTitle": "THE TRINITY SOUL GROOVE",
-      "views": 43,
-      "score": 52,
-      "publishedAt": "2026-06-06"
-    },
-    {
-      "id": "JpYeQkbQCPo",
-      "title": "No Te Muevas",
-      "channelTitle": "Felype Candido - Topic",
-      "views": 34,
+      "id": "krKEFgmUuVg",
+      "title": "CAUTION!",
+      "channelTitle": "ZAR - Topic",
+      "views": 0,
       "score": 2,
-      "publishedAt": "2026-06-13"
+      "publishedAt": "2026-08-13"
     },
     {
-      "id": "fsZ21HTFmO4",
-      "title": "Tutorial de Cuerdas de Amor",
-      "channelTitle": "El Profe Lautaro",
-      "views": 4,
+      "id": "1WqQDdIexXE",
+      "title": "Matalas",
+      "channelTitle": "MARIO MOTTA - Topic",
+      "views": 0,
       "score": 2,
-      "publishedAt": "2026-06-05"
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "id": "lHq8dctytHE",
+      "title": "De Lo Que Te Has Perdido",
+      "channelTitle": "MARIO MOTTA - Topic",
+      "views": 1,
+      "score": 2,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "id": "FG9LFIU3aYM",
+      "title": "SINNER",
+      "channelTitle": "Travy Wavy - Topic",
+      "views": 26,
+      "score": 2,
+      "publishedAt": "2026-07-21"
     }
   ]
 }
