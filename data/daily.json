@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "videos": [
     {
-      "id": "03yHzzDxDsI",
-      "title": "Das Track (Chmury Remix)",
-      "channelTitle": "Maciej Wunsch - Topic",
-      "views": 11,
-      "score": 2,
-      "publishedAt": "2026-02-19"
+      "id": "u9RbDQNjEUY",
+      "title": "【アコメロ担当講師】たちやまたろう「生-sei-」",
+      "channelTitle": "山口直己 / Acomelo -アコメロ-",
+      "views": 50,
+      "score": 102,
+      "publishedAt": "2026-02-10"
     },
     {
-      "id": "5YwsoOJh9_w",
-      "title": "sittin' sidewayz / 3 'n the mornin'",
-      "channelTitle": "KNLWKY - Topic",
+      "id": "FYICzxe856c",
+      "title": "Glokk40spaz - ON 1(Legendado-PT BR)",
+      "channelTitle": "disappear quick",
+      "views": 5,
+      "score": 2,
+      "publishedAt": "2026-01-30"
+    },
+    {
+      "id": "XQFDZW2hXeo",
+      "title": "denim tears",
+      "channelTitle": "wackem1300 - Topic",
       "views": 17,
       "score": 2,
-      "publishedAt": "2026-02-17"
+      "publishedAt": "2026-01-29"
     },
     {
-      "id": "-1ZS-GeEZPI",
-      "title": "leanin' off the color purple",
-      "channelTitle": "KNLWKY - Topic",
-      "views": 4,
-      "score": 2,
-      "publishedAt": "2026-02-17"
-    },
-    {
-      "id": "FBalM55bhbs",
-      "title": "22 February 2026",
-      "channelTitle": "Pollyanna Ligia",
-      "views": 8,
-      "score": 2,
-      "publishedAt": "2026-02-22"
-    },
-    {
-      "id": "ikHO4D_mQwA",
-      "title": "I Say",
-      "channelTitle": "Lexx Mercedes - Topic",
-      "views": 2,
+      "id": "rUbBMtSX3AI",
+      "title": "Sténose",
+      "channelTitle": "Syalazar - Topic",
+      "views": 6,
       "score": 2,
       "publishedAt": "2026-02-04"
+    },
+    {
+      "id": "oMDVVGDtQjM",
+      "title": "NIGHTFALL",
+      "channelTitle": "LuuhtaeGL - Topic",
+      "views": 7,
+      "score": 2,
+      "publishedAt": "2026-01-30"
     }
   ]
 }
